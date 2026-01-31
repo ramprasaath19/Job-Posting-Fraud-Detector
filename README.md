@@ -28,3 +28,8 @@ A Machine Learning-based web application to detect fraudulent job postings using
 
 ## 📂 Project Structure
 
+## 🎥 Demo Video
+
+Click below to watch the project demo:
+
+[Download Demo Video](demo/demo_video.mp4)
